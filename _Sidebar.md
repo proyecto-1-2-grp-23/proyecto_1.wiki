@@ -5,7 +5,7 @@
 -----------
 ### Objetivos restricciones y requisitos de calidad
 
-* [Hoja de trabajo con objetivos restricciones y requisitos de calidad](Hoja-trabajo)
+* [Hoja de trabajo con objetivos restricciones y requisitos de calidad](Hoja-de-trabajo-con-objetivos-restricciones-y-requisitos-de-calidad)
 -----------
 
 ### Estrategia de pruebas
