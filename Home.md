@@ -2,4 +2,6 @@
 | Nombre | Correo |
 |----------------|----------------------|
 | David Morales Aguilar | d.moralesa2@uniandes.edu.co | 
-| Gustavo Romero Nocua  | g.romeron2@uniandes.edu.com.co |
+| Luis Felipe Cruz Ceballos  | lf.cruz2@uniandes.edu.co |
+| Daniel Armando Babativa Aparicio | da.babativa@uniandes.edu.co|
+| María Fernanda García Murcia  | mf.garciam1@uniandes.edu.co |
