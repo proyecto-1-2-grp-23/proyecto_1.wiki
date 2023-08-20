@@ -1,15 +1,23 @@
-### Documento de alcance
-* [Documento de alcance ](Documento-Alcence)
+### Alcance
+
+* [Documento de alcance ](Documento-Alcance)
 
 -----------
-### Hoja de trabajo con objetivos restricciones y requisitos de calidad
+### Objetivos restricciones y requisitos de calidad
 
+* [Hoja de trabajo con objetivos restricciones y requisitos de calidad](Hoja-trabajo)
 -----------
 
-### Documento estrategia de pruebas
+### Estrategia de pruebas
+
+
+* [Documento de Estrategia de Pruebas](Documento-Estrategias)
 
 ---
 
-### Vision de Arquitectura
+### Visión de Arquitectura
+
+
+* [Visión de Arquitectura](Visión-Arquitectura)
 
 ---
