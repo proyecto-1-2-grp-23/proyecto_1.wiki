@@ -9,4 +9,4 @@ https://uniandes.sharepoint.com/:p:/s/Proyectofinal1/ERQUzWpV5JlKrZSQ2_79a_kBSPS
 
 ![arquitectura (5)](https://github.com/proyecto-1-2-grp-23/proyecto_1/assets/99548876/8adc40ea-2869-4150-afaa-0d4a9a215560)
 
-![arquitectura (7)](https://github.com/proyecto-1-2-grp-23/proyecto_1/assets/99548876/4b64dcdc-6c73-412b-baac-a533117a8497)
+![arquitectura (6)](https://github.com/proyecto-1-2-grp-23/proyecto_1/assets/99548876/21cae37c-1995-43b3-9df2-7f79ee5003ea)
