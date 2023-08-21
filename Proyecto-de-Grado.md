@@ -1,7 +1,0 @@
-## Integrantes
-| Nombre | Correo |
-|----------------|----------------------|
-| David Morales Aguilar | d.moralesa2@uniandes.edu.co | 
-| Luis Felipe Cruz Ceballos  | lf.cruz2@uniandes.edu.co |
-| Daniel Armando Babativa Aparicio | da.babativa@uniandes.edu.co|
-| María Fernanda García Murcia  | mf.garciam1@uniandes.edu.co |
