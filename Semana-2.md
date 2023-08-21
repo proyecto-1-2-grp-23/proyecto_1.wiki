@@ -18,8 +18,8 @@
 
 | Entregables de la semana                        | Link                                                                                 |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Alcance                                         | [ver contenido](Documento-Alcance)                                                   |
-| Objetivos restricciones y requisitos de calidad | [ver contenido](Hoja-de-trabajo-con-objetivos-restricciones-y-requisitos-de-calidad) |
-| Estrategia de pruebas                           | [ver contenido](Documento-Estrategias)                                               |
-| Visión de Arquitectura                          | [ver contenido](Visión-Arquitectura)                                                 |
+| Alcance                                         | [ver contenido](week2-Alcance)                                                   |
+| Objetivos restricciones y requisitos de calidad | [ver contenido](week2-Requisitos-de-calidad) |
+| Estrategia de pruebas                           | [ver contenido](week2-Estrategias)                                               |
+| Visión de Arquitectura                          | [ver contenido](week2-Arquitectura)                                                 |
 
