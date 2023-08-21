@@ -1,9 +1,5 @@
 ### [**Home**](Home)
-## Semana 1
+## [Semana 1](Home)
+## [Semana 2](Semana-2)
 
-## Semana 2
-* [Entregables relacionados ](Semana-2)
-
-
-
-## Semana 3
+## [Semana 3](Home)
