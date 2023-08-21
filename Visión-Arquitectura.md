@@ -24,11 +24,6 @@ https://uniandes.sharepoint.com/:p:/s/Proyectofinal1/ERQUzWpV5JlKrZSQ2_79a_kBSPS
 ###  Esfuerzo Estimado​ (Horas / Hombre)​
 - El esfuerzo estimado se calcula con respecto a la velocidad de los desarrolladores, sin embargo, podemos acotar un valor aproximado:​
 
-- Por desarrollador​ 15 horas/semanales​
-- Total horas/semana de trabajo grupo​ 60 horas/hombre​
-- Total 2 primeros meses(8 semanas) - Proyecto 1​ 480 horas/ciclo​
-- Total 2 meses(8 semanas) - Proyecto 2​ 960 horas/ciclo
-
 | Concepto                                                   | valoracion esfuerzo |
 | ---------------------------------------------------------- | ------------------- |
 | Por desarrollador                                          | 15 horas/semanales​ |
