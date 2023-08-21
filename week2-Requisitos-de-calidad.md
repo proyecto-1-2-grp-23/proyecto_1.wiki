@@ -82,6 +82,14 @@ https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EUvFtvTPaFpJtiw2SwM2xS4BaOy
 
 
 ## Requisitos de calidad
+
+> - **Desempeño (Latencia)**: Este atributo es importante porque ABD Jobs requiere que las respuestas sean oportunas ante los usuarios cuando se realicen diferentes tipos de pruebas y estas deben ser evaluadas a medida que van siendo solucionadas para tener alto nivel de confianza en reconocimiento de habilidades y adaptación del candidato a las mismas​
+> - **Facilidad de modificación** : Dado que el sistema por requerimiento debe ser fácil de modificar este atributo es importante para poder actualizar componentes en el sistema que permiten mantenerlo a la vanguardia de lo que el negocio requiere a medida que se avanza en el tiempo.
+> - **Desempeño (Escalabilidad)** : Este atributo es importante porque ABC Jobs necesita optimizar procesos para generar mayor respuesta en los mismos en un determinado tiempo.​
+> - **Disponibilidad** : Es importante ya que el sistema opera en diferentes países y regiones que cuentan con horario diferentes y en donde las pruebas deben ser habilitadas para cualquier candidato en cualquier momento sin importar su ubicación.​
+> - **Confidencialidad** : Dado que ABC Jobs cuenta con diferentes roles y diferentes tipos de procesos es importante que la información de las pruebas sea vista únicamente por aquellos usuarios que se encuentran habilitados según un rol asignado.​
+> - **Integridad**: Los datos de un candidato son sumamente importantes para los procesos que tiene ABC Jobs en cada proyecto con sus empresas. Por ello es importante que los datos se integren correctamente en los sistemas transversales de ABC y que estos datos se mantengan limpios en dicho paso de información entre aplicaciones.​
+
 ### Requisitos de calidad​​ # 1
 | Atributo                  | Estimulo                                                                                                      | Respuesta                                                                                 | Medida de respuesta ​  |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------- |
