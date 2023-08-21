@@ -13,7 +13,7 @@
 
 - [Link](Semana-2) a la documentación del proyecto creada en la wiki del repositorio de GitHub:​
 ​
-- [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3/timeline?shared=&atlOrigin=eyJpIjoiZDlhOWM1ZjdjY2JmNGUxN2FlZWU2YmJlNGNlMGY0ZTMiLCJwIjoiaiJ9) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
+- [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link]() Video en voicethread con el resumen del avance de la semana 
 
 | Entregables de la semana                        | Link                                                                                 |
