@@ -11,6 +11,16 @@
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link]() Video en voicethread con el resumen del avance de la semana 
 
+## Entregables de la semana
+
+|  Entregable     | Enlace|
+| ----------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Escenarios de calidad| [ver contenido]()                                                   |
+| Historias de usuario| [ver contenido]() |
+| Estrategia de pruebas                           | [ver contenido]()                                               |
+| Frameworks y ambientes| [ver contenido]()                                                 |
+
+
 
 	
     
