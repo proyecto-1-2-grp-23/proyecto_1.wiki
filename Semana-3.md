@@ -19,6 +19,7 @@
 | Historias de usuario| [ver contenido](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/[HUs.docx](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/HUs.docx?d=w6abec5fb25234640b4455a9942f24082&csf=1&web=1&e=b0Xruu)?d=w6abec5fb25234640b4455a9942f24082&csf=1&web=1&e=b0Xruu) |
 | Estrategia de pruebas                           | [ver contenido](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/Estrategia%20de%20pruebas.docx?d=w3c39e4ca6df64ad181101d9f5af15d41&csf=1&web=1&e=PuboAK)                                               |
 | Frameworks y ambientes| [ver contenido]()                                                 |
+| Presentación| [ver contenido](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/[Presentacion_week_3.pptx](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/Presentacion_week_3.pptx?d=w7be22f3bed8f43ae8c25e080b67d393a&csf=1&web=1&e=PtTUZe)?d=w7be22f3bed8f43ae8c25e080b67d393a&csf=1&web=1&e=PtTUZe)                                                 |
 
 
 
