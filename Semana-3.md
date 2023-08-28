@@ -16,10 +16,10 @@
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Escenarios de calidad| [ver contenido](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/Escenarios%20de%20calidad.docx?d=w3c2612d8939d42cea25a4607afe6c3a6&csf=1&web=1&e=Kej5vD)                                                   |
-| Historias de usuario| [ver contenido](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/[HUs.docx](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/HUs.docx?d=w6abec5fb25234640b4455a9942f24082&csf=1&web=1&e=iEGk0Q)?d=w6abec5fb25234640b4455a9942f24082&csf=1&web=1&e=iEGk0Q) |
+| Historias de usuario| [ver contenido](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EfvFvmojJUBGtEVamULyQIIBXGxd0Qke_hoRiUa2R0-lVw?e=tnvTc1) |
 | Estrategia de pruebas                           | [ver contenido](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/Estrategia%20de%20pruebas.docx?d=w3c39e4ca6df64ad181101d9f5af15d41&csf=1&web=1&e=PuboAK)                                               |
 | Frameworks y ambientes| [ver contenido]()                                                 |
-| Presentación| [ver contenido](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/[Presentacion_week_3.pptx](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_3/Presentacion_week_3.pptx?d=w7be22f3bed8f43ae8c25e080b67d393a&csf=1&web=1&e=wd6Efs)?d=w7be22f3bed8f43ae8c25e080b67d393a&csf=1&web=1&e=wd6Efs)                                                 |
+| Presentación| [ver contenido](https://uniandes.sharepoint.com/:p:/s/Proyectofinal1/ETsv4nuP7a5DjCXggLZ9OToBihK4BOyeBZHelihd1o0rNg?e=TOBjJV) |
 
 
 
