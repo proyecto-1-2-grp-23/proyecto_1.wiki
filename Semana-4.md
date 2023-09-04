@@ -8,11 +8,7 @@
 ## Links relacionados a la entrega de la semana​
 
 - [Link](Semana-4) a la documentación del proyecto creada en la wiki del repositorio de GitHub:​
-​
-- [Link]() de la documentación con respecto a los diagramas de modelos de arquitectura y diseño detallado de arquitectura:
-- [Link]() de la documentación con respecto al diseño del experimento de arquitectura:
-- [Link]() del refinamiento estrategia de pruebas
-- [Link]() Plan de trabajo y tablero
+- [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link](https://voicethread.com/share/23519656/) Video en voicethread con el resumen del avance de la semana 
 
 ## Entregables de la semana
