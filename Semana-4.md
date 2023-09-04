@@ -7,7 +7,7 @@
 
 ## Links relacionados a la entrega de la semana​
 
-- [Link](Semana-3) a la documentación del proyecto creada en la wiki del repositorio de GitHub:​
+- [Link](Semana-4) a la documentación del proyecto creada en la wiki del repositorio de GitHub:​
 ​
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link](https://voicethread.com/share/23519656/) Video en voicethread con el resumen del avance de la semana 
