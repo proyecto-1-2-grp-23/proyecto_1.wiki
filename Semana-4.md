@@ -1,6 +1,6 @@
 
 ## Objetivos de la semana
-- Diseñar la arquitectura de microservicios teniendo en cuenta los distintos tipos de diagramas de calidad detallado
+- Diseñar la arquitectura de microservicios teniendo en cuenta los distintos tipos de diagramas de visión de arquitectura
 - Detallar la arquitectura de los microservicios
 - Refinamiento estrategia de pruebas
 - Realizar el diseño del experimento
