@@ -4,7 +4,7 @@
 - Detallar requisitos funcionales a nivel de historias de usuario
 - Refinar documento de estrategia de pruebas​
 
-## Links relacionados a la entrega de la semana​
+## Links principales de la entrega semanal
 
 - [Link](Semana-3) a la documentación del proyecto creada en la wiki del repositorio de GitHub:​
 ​
