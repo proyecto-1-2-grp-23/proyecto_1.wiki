@@ -1,5 +1,5 @@
 
-## Integrante
+## Integrantes
 | Integrantes                       | Correo                      |
 | -------------------------------- | --------------------------- |
 | David  Morales Aguilar           | d.moralesa2@uniandes.edu.co |
