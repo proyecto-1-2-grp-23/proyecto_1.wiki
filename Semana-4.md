@@ -16,7 +16,7 @@
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Diagramas de modelos de arquitectura y diseño detallado de arquitectura | [ver contenido]()                                                   |
-| Diseño del experimento de arquitectura| [ver contenido]() |
-| Estrategia de pruebas                           | [ver contenido]()                                               |
-| Plan de trabajo y tablero| [ver contenido](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/Ec0tdKzzqIRKppXxi79aWeQBNN_b2M3AxhOtZ_BWZwhwNg?e=LIzfd7)                                                 |
+| Diseño del experimento de arquitectura| [ver contenido](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_4/entregables/Dise%C3%B1o%20del%20experimento.pptx?d=w5d30a02effc04dc993f941df66b29ea8&csf=1&web=1&e=BKcaFc) |
+| Estrategia de pruebas                           | [ver contenido](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_4/entregables/Estrategia%20de%20pruebas%20Semana%204.docx?d=w587242793a244b8889c14a6bbbb4498f&csf=1&web=1&e=pcWZ3I)                                               |
+| Plan de trabajo y tablero| [ver contenido](https://github.com/orgs/proyecto-1-2-grp-23/projects/2/views/1)                                     |
 | Presentación| [ver contenido](https://uniandes.sharepoint.com/:p:/s/Proyectofinal1/ETsv4nuP7a5DjCXggLZ9OToBihK4BOyeBZHelihd1o0rNg?e=TOBjJV) |
