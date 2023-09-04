@@ -7,7 +7,7 @@
 - Definir la visión de arquitectura para el proyecto​
 - Crear un plan de trabajo para el proyecto 1
 
-## Links relacionados a la entrega de la semana​
+## Links principales de la entrega semanal
 
 - [Link](https://miro.com/app/board/uXjVMu32PD8=/?share_link_id=244744885151)  al Miro en donde realizamos el trabajo  colaborativo de creación de las vistas de arquitectura:​
 
