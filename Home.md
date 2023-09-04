@@ -1,6 +1,6 @@
 
 ## Integrantes
-| Integrantes                       | Correo                      |
+| Integrante                       | Correo                      |
 | -------------------------------- | --------------------------- |
 | David  Morales Aguilar           | d.moralesa2@uniandes.edu.co |
 | María Fernanda García Murcia     | mf.garciam1@uniandes.edu.co |
