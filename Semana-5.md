@@ -11,11 +11,6 @@
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link](https://voicethread.com/share/23519656/) Video en voicethread con el resumen del avance de la semana 
 
-## Entregables de la semana
-
-|  Entregable     | Enlace|
-| ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Diagramas de modelos de arquitectura y diseño detallado de arquitectura | [ver contenido](
 ## Objetivos de la semana
 - Diseñar la arquitectura de microservicios teniendo en cuenta los distintos tipos de diagramas de visión de arquitectura
 - Detallar la arquitectura de los microservicios
