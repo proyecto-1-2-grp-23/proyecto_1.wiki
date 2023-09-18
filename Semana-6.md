@@ -10,7 +10,8 @@
 - [Link](Semana-6) a la documentación del proyecto creada en la wiki del repositorio de GitHub:​
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link](https://voicethread.com/myvoice/thread/24374242) Video en voicethread con el resumen del avance de la semana 
-
+- [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EUGd_P5jhipHpwQzdob1IAMB9O2pIZFFSPTiM1OwZdrmkA?e=rq6QuW) Video experimento 1
+- [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EbcdD1Hz0MZPilWU_QpLvIoBCasqrBCA-v_ala8oFgU46g?e=8oxihw) Video experimento 2
 ## Entregables de la semana
 
 |  Entregable     | Enlace|
