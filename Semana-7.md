@@ -11,7 +11,7 @@
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link](https://voicethread.com/myvoice/thread/24374242) Video en voicethread con el resumen del avance de la semana 
 - [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EUGd_P5jhipHpwQzdob1IAMB9O2pIZFFSPTiM1OwZdrmkA?e=rq6QuW) Video experimento 1
-- [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EbcdD1Hz0MZPilWU_QpLvIoBCasqrBCA-v_ala8oFgU46g?e=8oxihw) Video experimento 2
+- [Link](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_7/Experimento%202/Ajuste_Experimentacion.mp4?csf=1&web=1&e=Hpmg3f) Video experimento 2
 ## Entregables de la semana
 
 |  Entregable     | Enlace|
