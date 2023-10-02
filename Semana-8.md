@@ -16,11 +16,8 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-|  | [ver contenido]()                                                   |
-| Diseño del experimento de arquitectura| [ver contenido]() |
-| Estrategia de pruebas                           | [ver contenido]()                                               |
-| Plan de trabajo y tablero| [ver contenido]()                                     |
-| Mockups Figma| [ver contenido]()                                     |
+
+| Manual Técnico| [ver contenido](https://uniandes.sharepoint.com/:b:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Manual%20Tecnico/Manual%20T%C3%A9cnico.pdf?csf=1&web=1&e=BnilEu)                                     |
 | Prototipo Figma Web| [ver contenido]()                                     |
 | Prototipo Figma Movil| [ver contenido]()                                     |
 | Presentación| [ver contenido]() [Documentación]()                                                   |
