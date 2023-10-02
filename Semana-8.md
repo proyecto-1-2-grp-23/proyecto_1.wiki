@@ -16,13 +16,13 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Diagramas de modelos de arquitectura y diseño detallado de arquitectura | [ver contenido](https://uniandes.sharepoint.com/:p:/s/Proyectofinal1/ERGUhIr690lDuR1RNzn1HpgBm5vqkKHkt34f0keCj6mJHw?e=VWGcd1) [Documentación](https://uniandes.sharepoint.com/:b:/s/Proyectofinal1/EU2f8wkPxYRMhZ8xUiHneh8BoGaJXQgmu7NtlJ_qglStIw?e=LJu6jr)                                                   |
-| Diseño del experimento de arquitectura| [ver contenido](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_4/entregables/Dise%C3%B1o%20del%20experimento.pptx?d=w5d30a02effc04dc993f941df66b29ea8&csf=1&web=1&e=BKcaFc) |
-| Estrategia de pruebas                           | [ver contenido](https://uniandes.sharepoint.com/:w:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_4/entregables/Estrategia%20de%20pruebas%20Semana%204.docx?d=w587242793a244b8889c14a6bbbb4498f&csf=1&web=1&e=pcWZ3I)                                               |
-| Plan de trabajo y tablero| [ver contenido](https://github.com/orgs/proyecto-1-2-grp-23/projects/2/views/1)                                     |
-| Mockups Figma| [ver contenido](https://www.figma.com/file/2iL2WAadfUcW11R9h42poW/Mockups_Web_Mobile-project-1?type=design&node-id=0%3A1&mode=design&t=ibZpP9D6PAFsrxsl-1)                                     |
-| Prototipo Figma Web| [ver contenido](https://www.figma.com/proto/2iL2WAadfUcW11R9h42poW/Mockups_Web_Mobile-project-1?type=design&node-id=227-2&t=AtrokMD1f7WySy0U-1&scaling=contain&page-id=16%3A731&starting-point-node-id=227%3A2&mode=design )                                     |
-| Prototipo Figma Movil| [ver contenido](https://www.figma.com/proto/2iL2WAadfUcW11R9h42poW/Mockups_Web_Mobile-project-1?type=design&node-id=231-502&t=57QX6c2YF5eKfBGv-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=231%3A502&show-proto-sidebar=1&mode=design)                                     |
-| Presentación| [ver contenido](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_7/Entregables/Presentacion_week_7.pptx?d=wc804964e1ba34292b4c67f34622a9749&csf=1&web=1&e=5mxWqO) [Documentación](https://uniandes.sharepoint.com/:b:/s/Proyectofinal1/EU2f8wkPxYRMhZ8xUiHneh8BoGaJXQgmu7NtlJ_qglStIw?e=upAFvc)                                                   |
-| Video explicativo experimento1 | [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ESsp3JpzQaxFq50auLxVlK4BYe3tMICE5-XZzPdpYYazXQ?e=xEy6GK)   |
-| Video explicativo experimento2 | [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EbRekOzQj79MrVGz6_SWLN8BSrBGAyze7yFyw8-23Z_vFw?e=KusPT7)   |
+|  | [ver contenido]()                                                   |
+| Diseño del experimento de arquitectura| [ver contenido]() |
+| Estrategia de pruebas                           | [ver contenido]()                                               |
+| Plan de trabajo y tablero| [ver contenido]()                                     |
+| Mockups Figma| [ver contenido]()                                     |
+| Prototipo Figma Web| [ver contenido]()                                     |
+| Prototipo Figma Movil| [ver contenido]()                                     |
+| Presentación| [ver contenido]() [Documentación]()                                                   |
+| Video explicativo experimento1 | [Ver video]()   |
+| Video explicativo experimento2 | [Ver video]()   |
