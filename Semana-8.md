@@ -16,9 +16,7 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-
 | Manual Técnico| [ver contenido](https://uniandes.sharepoint.com/:b:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Manual%20Tecnico/Manual%20T%C3%A9cnico.pdf?csf=1&web=1&e=BnilEu)                                     |
-| Prototipo Figma Web| [ver contenido]()                                     |
 | Prototipo Figma Movil| [ver contenido]()                                     |
 | Presentación| [ver contenido]() [Documentación]()                                                   |
 | Video explicativo experimento1 | [Ver video]()   |
