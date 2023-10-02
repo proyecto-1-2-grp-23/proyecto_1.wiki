@@ -26,5 +26,5 @@
 | Prototipo Figma Web| [ver contenido](https://www.figma.com/proto/2iL2WAadfUcW11R9h42poW/Mockups_Web_Mobile-project-1?type=design&node-id=235-1190&t=AtrokMD1f7WySy0U-1&scaling=contain&page-id=16%3A731&starting-point-node-id=227%3A2)                                     |
 | Presentación| [ver contenido](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Entregables/Presentacion_week_8.pptx?d=w16553465240b433784547daf5885471e&csf=1&web=1&e=Bie9Dn)                                                  |
 | Video explicativo manual técnico| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Videos/Manual%20Tecnico.mp4?csf=1&web=1&e=3rqURy)   |
-| Video explicativo manual de usuario| [Ver video](https://uniandes.sharepoint.com/:b:/s/Proyectofinal1/EdymLOxCREZBrXYY5eBpStsB2novp5uugt93VEJuTAvAbQ?e=HArSaB)   |
+| Video explicativo manual de usuario| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ES7oDIieTZRBrPAJu5PYx3UBluIL4VHFX4NFuFt00yvMOw?e=Gldhbh)   |
 | Video explicativo lecciones aprendidas| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Videos/Lecciones%20Aprendidas.mov?csf=1&web=1&e=gd19Ou)   |
