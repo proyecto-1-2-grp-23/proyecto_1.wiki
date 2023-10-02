@@ -24,4 +24,4 @@
 | Prototipo Figma Movil| [ver contenido]()                                     |
 | Presentación| [ver contenido](https://uniandes.sharepoint.com/:p:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Entregables/Presentacion_week_8.pptx?d=w16553465240b433784547daf5885471e&csf=1&web=1&e=Bie9Dn)                                                  |
 | Video explicativo manual técnico| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Videos/Manual%20Tecnico.mp4?csf=1&web=1&e=3rqURy)   |
-| Video explicativo experimento2 | [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Videos/Lecciones%20Aprendidas.mov?csf=1&web=1&e=gd19Ou)   |
+| Video explicativo lecciones aprendidas| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Videos/Lecciones%20Aprendidas.mov?csf=1&web=1&e=gd19Ou)   |
