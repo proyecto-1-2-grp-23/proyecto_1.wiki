@@ -14,3 +14,4 @@
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Video explicativo CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/Videos/CI-CD.mp4?csf=1&web=1&e=h4xqPR)|
 | Video explicativo de Backend| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/Videos/Backend.mov?csf=1&web=1&e=Y86I0K)   |
+| Video explicativo de Mobile| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ERi1-sgKs_NCq25iMVpbqyYB3Rnr5T7uhf4xXGn7wiWPfw?e=jHAJfy)   |
