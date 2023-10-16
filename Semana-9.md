@@ -6,7 +6,7 @@
 
 ## Links principales de la entrega semanal
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
-- [Link](https://uniandes.voicethread.com/share/24624683/​) Video en voicethread con el resumen del avance de la semana 
+- [Link](https://uniandes.voicethread.com/myvoice/thread/24925320​) Video en voicethread con el resumen del avance de la semana 
 - [Link](https://github.com/proyecto-1-2-grp-23/proyecto_1/actions) Git Actions
 ## Entregables de la semana
 
