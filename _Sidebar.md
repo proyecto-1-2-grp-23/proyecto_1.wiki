@@ -10,3 +10,4 @@
 ## Proyecto 2
 ### [Semana 1](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Semana-9)
 > #### [Burdownchart](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Burdownchart-S1_1)
+> #### [Velocity time chart](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Velocity-Tiime-Chart-S1_1)
