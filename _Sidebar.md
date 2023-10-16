@@ -7,5 +7,6 @@
 ### [Semana 6](Semana-6)
 ### [Semana 7](Semana-7)
 ### [Semana 8](Semana-8)
-### [Semana 9](Semana-9)
+## Proyecto 2
+### [Semana 1](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Semana-9)
 > #### [Burdownchart](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Burdownchart-S1_1)
