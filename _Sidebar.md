@@ -8,4 +8,4 @@
 ### [Semana 7](Semana-7)
 ### [Semana 8](Semana-8)
 ### [Semana 9](Semana-9)
-> #### [Burdownchart](Burdownchart-S1_1)
+> #### [Burdownchart](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Burdownchart-S1_1)
