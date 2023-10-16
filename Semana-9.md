@@ -1,17 +1,10 @@
 ## Objetivos de la semana
-- Documentación técnica
-- Documento final de arquitectura Proyecto I 
-- Historias de usuario detalladas del Sprint 1 del Proyecto 2 
-- Presentación del prototipo web/móvil final 
-- Se incluyen el prototipo final 
-- Se incluye la guía de usuario 
-- Documento de lecciones aprendidas Proyecto I
-- Plan de trabajo y tablero cerrados
+- Configuración del ambiente de trabajo DevOps
+- Evidencias de avance semanal
+- Tablero del Proyecto 
 - Video con evidencias
 
 ## Links principales de la entrega semanal
-
-- [Link](Semana-7) a la documentación del proyecto creada en la wiki del repositorio de GitHub:​
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link](https://uniandes.voicethread.com/share/24624683/​) Video en voicethread con el resumen del avance de la semana 
 - [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ERoofUp-qyFBn_zhefaq8sABC5SolGCl-XvRvOitu1LGdQ?e=Qf9DYH) Video manual tecnico
