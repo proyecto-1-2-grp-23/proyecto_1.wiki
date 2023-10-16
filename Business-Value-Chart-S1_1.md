@@ -15,8 +15,6 @@ PFY-69 | 2 | 19
 PFY-33 | 2 | 21
 PFY-30 | 2 | 23
 
-
-![image](https://github.com/proyecto-1-2-grp-23/proyecto_1/assets/98669550/54d33814-c3a9-40d1-8a98-9c835bcc5d39)
-
+![image](https://github.com/proyecto-1-2-grp-23/proyecto_1/assets/98669550/cdb1970d-8ed4-47cc-b877-26b3480a90b1)
 
 Con lo anterior se cuenta con una entrega de valor al negocio del 23%
