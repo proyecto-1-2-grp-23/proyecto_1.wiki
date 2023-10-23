@@ -15,3 +15,11 @@
 | Video explicativo CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/Videos/CI-CD.mp4?csf=1&web=1&e=h4xqPR)|
 | Video explicativo de Backend| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/Videos/Backend.mov?csf=1&web=1&e=Y86I0K)   |
 | Video explicativo de Mobile| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ERi1-sgKs_NCq25iMVpbqyYB3Rnr5T7uhf4xXGn7wiWPfw?e=jHAJfy)   |
+
+## Gráficos
+
+|  Grafico| Enlace|
+| ----------------------------------------------- | ------------------------------------------------------------------------------------ |
+|Burdown chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Burdownchart-S1_1)|
+|Velocity time chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Velocity-Tiime-Chart-S1_1)|
+|Business value chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Business-Value-Chart-S1_1)|
