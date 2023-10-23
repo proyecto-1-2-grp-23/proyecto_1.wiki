@@ -27,3 +27,7 @@
 |Velocity time chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Velocity-Tiime-Chart-S1_2)|
 |Business value chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Business-Value-Chart-S1_2)|
 |Releaseburndown chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Releaseburndown-Chart-S1_2)|
+
+## Retrospectiva
+
+Para visualizar la restrospectiva dirigirse a la siguientes página: [retrospectiva] (https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Retrospectiva-S1)
