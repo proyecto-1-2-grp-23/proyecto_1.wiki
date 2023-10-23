@@ -26,3 +26,4 @@
 |Burdown chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Burdownchart-S1_2)|
 |Velocity time chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Velocity-Tiime-Chart-S1_2)|
 |Business value chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Business-Value-Chart-S1_2)|
+|Releaseburndown chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Releaseburndown-Chart-S1_2)|
