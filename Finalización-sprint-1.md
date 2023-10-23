@@ -30,4 +30,4 @@
 
 ## Retrospectiva
 
-Para visualizar la restrospectiva dirigirse a la siguientes página: [retrospectiva] (https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Retrospectiva-S1)
+Para visualizar la restrospectiva dirigirse a la siguientes página: [Retrospectiva](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Retrospectiva-S1)
