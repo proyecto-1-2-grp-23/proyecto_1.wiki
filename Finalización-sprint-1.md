@@ -16,3 +16,13 @@
 | Video explicativo de Backend| [Ver video]()   |
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
+
+
+
+## Gráficos
+
+|  Grafico| Enlace|
+| ----------------------------------------------- | ------------------------------------------------------------------------------------ |
+|Burdown chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Burdownchart-S1_2)|
+|Velocity time chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Velocity-Tiime-Chart-S1_2)|
+|Business value chart | [Ver](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Business-Value-Chart-S1_2)|
