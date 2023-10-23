@@ -1,4 +1,4 @@
-Velocity Tiime Chart
+Velocity Time Chart
 
 La gráfica a continuación se presenta con los puntos de historia trabajados en la semana 1 y 2 VS los puntos planeados segun lo previsto en el inicio del proyecto. Se realiza con eje Y los PHU del sprint VS en eje X con el tiempo en días para dar claridad del avance de la semana
 
