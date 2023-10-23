@@ -6,7 +6,7 @@
 
 ## Links principales de la entrega semanal
 - [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3/backlog) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
-- [Link](https://voicethread.com/myvoice/thread/25147914) Video en voicethread con el resumen del avance de la semana 
+- [Link]() Video en voicethread con el resumen del avance de la semana 
 - [Link](https://github.com/proyecto-1-2-grp-23/proyecto_1/actions) Git Actions
 ## Entregables de la semana
 
@@ -14,7 +14,7 @@
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Video explicativo FT-22 - incidencias 96-112-113| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_2/Videos/Sprint1-users.mp4?csf=1&web=1&e=tf2wwf)|
 | Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/Efo4KKRG1ipLnHD-WMDrfJwBi5V3D0eR79Ca2Dlu6FS7Yg)   |
-| Video explicativo de Mobile| [Ver video]()   |
+| Video explicativo de Mobile| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/Ed5CoU2Z70BFn6ZbdBeocVUBR26qIEeuVyDqpdIBoV882w?e=a8I6vA)   |
 | Video explicativo de Web| [Ver video]()   |
 
 
