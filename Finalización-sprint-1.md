@@ -5,10 +5,10 @@
 - Video con evidencias
 
 ## Links principales de la entrega semanal
-- [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3/backlog) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
-- [Link] () Video en voicethread con el resumen del avance de la semana 
-- [Link] (https://github.com/proyecto-1-2-grp-23/proyecto_1/actions) Git Actions
-- [Link] (https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3) Tablero del proyecto
+- [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3/backlog) a Jira en donde gestionamos las Épicas, Features e Historias de usuario
+- [Link]() Video en voicethread con el resumen del avance de la semana 
+- [Link](https://github.com/proyecto-1-2-grp-23/proyecto_1/actions) Git Actions
+- [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3) Tablero del proyecto
 
 ## Entregables de la semana
 
