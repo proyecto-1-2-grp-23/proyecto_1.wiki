@@ -10,6 +10,3 @@
 ## Proyecto 2
 ### [Semana 1](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Semana-9)
 ### [Semana 2](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Finalizaci%C3%B3n-sprint-1)
-> ### [Burdown chart](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Burdownchart-S1_2)
-> ### [Velocity time chart](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Velocity-Tiime-Chart-S1_2)
-> ### [Business value chart](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Business-Value-Chart-S1_2)
