@@ -12,7 +12,7 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Video explicativo CI/CD| [Ver video]()|
+| Video explicativo CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/Efo4KKRG1ipLnHD-WMDrfJwBi5V3D0eR79Ca2Dlu6FS7Yg)|
 | Video explicativo de Backend| [Ver video]()   |
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
