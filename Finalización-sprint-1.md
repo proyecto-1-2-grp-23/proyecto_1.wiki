@@ -12,7 +12,7 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Video explicativo CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/Efo4KKRG1ipLnHD-WMDrfJwBi5V3D0eR79Ca2Dlu6FS7Yg)|
+| Video explicativo FT-22 - incidencias 96-112-113| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_2/Videos/Sprint1-users.mp4?csf=1&web=1&e=tf2wwf)|
 | Video explicativo de Backend| [Ver video]()   |
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
