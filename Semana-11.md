@@ -9,7 +9,7 @@
 - [Link](https://uniandes.voicethread.com/share/25148363/) Video en voicethread con el resumen del cierre del sprint 
 - [Link](https://github.com/proyecto-1-2-grp-23/proyecto_1/actions) Git Actions
 - [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3) Tablero del proyecto
-- [Link](https://sonarcloud.io/dashboard?id=proyecto-1-2-grp-23_proyecto_1&branch=develop&resolved=false) Análisis estático de Sonar
+- [Link](https://sonarcloud.io/project/overview?id=proyecto-1-2-grp-23_proyecto_1) Análisis estático de Sonar
 
 ## Entregables de la semana
 
