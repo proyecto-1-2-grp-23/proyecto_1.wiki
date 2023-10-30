@@ -15,10 +15,13 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Video explicativo FT-22 - incidencias 96-112-113| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_2/Videos/Sprint1-users.mp4?csf=1&web=1&e=tf2wwf)|
-| Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/Efo4KKRG1ipLnHD-WMDrfJwBi5V3D0eR79Ca2Dlu6FS7Yg)   |
-| Video explicativo de Mobile| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/Ed5CoU2Z70BFn6ZbdBeocVUBR26qIEeuVyDqpdIBoV882w?e=a8I6vA)   |
-| Video explicativo de Web| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ESWMPujSLBdAj88Rcg3ZqpsBuq1mSVrzAhVyJ4-oiDoHAw?e=heOz2T)   |
+| Video avance back| [Ver video]()|
+| Video avance de CI/CD| [Ver video]()   |
+| Video avance mobile| [Ver video]()   |
+| Video avance Web| [Ver video]()   |
+| Mockups web |[Ver prototipo](https://www.figma.com/proto/GIberzgQrjdOE9DKD1Ta5u/Dise%C3%B1o-web?type=design&node-id=2-5&t=Ujr8NGsNvG6y9yqL-0&scaling=contain&page-id=0%3A1&starting-point-node-id=2%3A5) |
+| Mockups móvil | [Ver prototipo](https://www.figma.com/proto/ERVDackk4X6jJjkD1xQqjX/Dise%C3%B1o-Movil?type=design&node-id=1-2&t=1wzJuwA9HLJIZ4lv-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2) |
+
 
 
 
