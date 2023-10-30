@@ -19,8 +19,8 @@
 | Video avance de CI/CD| [Ver video]()   |
 | Video avance mobile| [Ver video]()   |
 | Video avance Web| [Ver video]()   |
-| Mockups web |[Ver prototipo](https://www.figma.com/proto/GIberzgQrjdOE9DKD1Ta5u/Dise%C3%B1o-web?type=design&node-id=2-5&t=Ujr8NGsNvG6y9yqL-0&scaling=contain&page-id=0%3A1&starting-point-node-id=2%3A5) |
-| Mockups móvil | [Ver prototipo](https://www.figma.com/proto/ERVDackk4X6jJjkD1xQqjX/Dise%C3%B1o-Movil?type=design&node-id=1-2&t=1wzJuwA9HLJIZ4lv-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2) |
+| Mockups web |[Ver prototipo](https://www.figma.com/file/GIberzgQrjdOE9DKD1Ta5u/Dise%C3%B1o-web?type=design&node-id=0%3A1&mode=design&t=Ujr8NGsNvG6y9yqL-1) |
+| Mockups móvil | [Ver prototipo](https://www.figma.com/file/ERVDackk4X6jJjkD1xQqjX/Dise%C3%B1o-Movil?type=design&node-id=0%3A1&mode=design&t=1wzJuwA9HLJIZ4lv-1) |
 
 
 
