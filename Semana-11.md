@@ -17,7 +17,7 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Video avance back| [Ver video]()|
+| Video avance back| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_3/Videos/Creacion_Equipo_Trabajo.mp4?csf=1&web=1&e=LtaEPa)|
 | Video avance de CI/CD| [Ver video]()   |
 | Video avance mobile| [Ver video]()   |
 | Video avance Web| [Ver video]()   |
