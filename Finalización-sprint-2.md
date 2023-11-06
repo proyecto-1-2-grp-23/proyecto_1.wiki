@@ -18,7 +18,7 @@
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Video explicativo Back| [Ver video]()|
-| Video explicativo de CI/CD| [Ver video]()   |
+| Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EUYDfldO5ZxJigIS0g8AfvQBr9FMwTJscrTZgoJTDZcVxQ?e=cHwwp1)   |
 | Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EWdeywRERVNCj4BYVWuO6-wBwn2WPKYBK8JnlYsNWTZiDw?e=1AEqbf)|
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
