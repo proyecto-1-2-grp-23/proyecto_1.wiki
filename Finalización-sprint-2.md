@@ -19,8 +19,12 @@
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Video explicativo Back| [Ver video]()|
 | Video explicativo de CI/CD| [Ver video]()   |
+| Documento de contexto CI/CD| [Ver documento]()|
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
+| Documento de Flujo de trabajo y estrategia de versionamiento| [Ver documento]()|
+| Documento de análisis de ejecución de pruebas| [Ver documento]()|
+
 
 
 
