@@ -6,7 +6,7 @@
 
 ## Links principales de la entrega semanal
 - [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3/backlog) a Jira en donde gestionamos las Épicas, Features e Historias de usuario
-- [Link]() Video en voicethread con el resumen del cierre del sprint 
+- [Link](https://uniandes.voicethread.com/share/25193606/) Video en voicethread con el resumen del cierre del sprint 
 - [Link](https://github.com/proyecto-1-2-grp-23/proyecto_1/actions) Git Actions
 - [Link](https://e-porra-uniandes.atlassian.net/jira/software/projects/PYF/boards/3) Tablero del proyecto
 - [Link](https://sonarcloud.io/project/overview?id=proyecto-1-2-grp-23_proyecto_1) Análisis estático de Sonar
@@ -17,7 +17,7 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Video explicativo Back| [Ver video]()|
+| Video explicativo Back| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/Eb-eqfXzD0FCki1EKYFi1xsBi_7aVs9ug6jzzXAmK1sgGA?e=lnLdCP)|
 | Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EUYDfldO5ZxJigIS0g8AfvQBr9FMwTJscrTZgoJTDZcVxQ?e=cHwwp1)   |
 | Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EWdeywRERVNCj4BYVWuO6-wBwn2WPKYBK8JnlYsNWTZiDw?e=1AEqbf)|
 | Video explicativo de Mobile| [Ver video]()   |
