@@ -22,7 +22,7 @@
 | Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EWdeywRERVNCj4BYVWuO6-wBwn2WPKYBK8JnlYsNWTZiDw?e=1AEqbf)|
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
-| Documento de Flujo de trabajo y estrategia de versionamiento| [Ver documento]()|
+| Documento de Flujo de trabajo y estrategia de versionamiento| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EUjnuulCOONLki7B3gP8ioMBtlIVlE1RHDb0RYhr0u6e7Q?e=svaNUU)|
 | Documento de análisis de ejecución de pruebas| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/ERporWBpaMVMrqqoxWzh9B0Bixq62kAF6nBEw36NtSujzQ?e=hfH3Fz)|
 
 
