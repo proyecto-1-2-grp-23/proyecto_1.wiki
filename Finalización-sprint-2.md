@@ -21,7 +21,7 @@
 | Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EUYDfldO5ZxJigIS0g8AfvQBr9FMwTJscrTZgoJTDZcVxQ?e=cHwwp1)   |
 | Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EWdeywRERVNCj4BYVWuO6-wBwn2WPKYBK8JnlYsNWTZiDw?e=1AEqbf)|
 | Video explicativo de Mobile| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EWzuZe23n11HstlACQmtmFgBF8HxuqyRH8S07mW78szQEA?e=OMD1Il)   |
-| Video explicativo de Web| [Ver video]()   |
+| Video explicativo de Web| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EYye334wKfBHjDrd20WlnrcBl4BiBcu5xHbh6RDNMhmB7g?e=uYvfth)   |
 | Documento de Flujo de trabajo y estrategia de versionamiento| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EUjnuulCOONLki7B3gP8ioMBtlIVlE1RHDb0RYhr0u6e7Q?e=svaNUU)|
 | Documento de análisis de ejecución de pruebas| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/ERporWBpaMVMrqqoxWzh9B0Bixq62kAF6nBEw36NtSujzQ?e=hfH3Fz)|
 
