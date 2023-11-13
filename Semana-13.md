@@ -16,7 +16,7 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Videos avance back| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_5/videos/Avances%20Backend%20-%20Daniel.mov?csf=1&web=1&e=PvtPpG) [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_5/videos/Avances%20Backend%20-%20David.mp4?csf=1&web=1&e=RXi7jK)|
+| Videos avance back| [Ver video Daniel](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_5/videos/Avances%20Backend%20-%20Daniel.mov?csf=1&web=1&e=PvtPpG) [Ver video David](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_5/videos/Avances%20Backend%20-%20David.mp4?csf=1&web=1&e=RXi7jK) [Ver video Luis](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_5/videos/Avance_Movil-Luis.mp4?csf=1&web=1&e=17Bm0V)|
 | Video avance de CI/CD| [Ver video]()   |
 | Video VoiceThread| [Ver video]()   |
 
