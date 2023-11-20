@@ -16,7 +16,7 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Videos avance back| [Ver video 1](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back.mov?csf=1&web=1&e=J3dP1Q) [Ver video 2]()|
+| Videos avance back| [Ver video 1](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back%20I.mov?csf=1&web=1&e=R2XUH7) [Ver video 2](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back%20II.mp4?csf=1&web=1&e=oBPcg5)|
 | Video explicativo de Mobile| [Ver video]()  |
 | Video VoiceThread| [Ver video]()  |
 
