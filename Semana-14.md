@@ -18,7 +18,7 @@
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Videos avance back| [Ver video 1](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back%20I.mov?csf=1&web=1&e=R2XUH7) [Ver video 2](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back%20II.mp4?csf=1&web=1&e=oBPcg5)|
 | Video explicativo de Mobile| [Ver video]()  |
-| Video explicativo de Web| [Ver video]()  |
+| Video explicativo de Web| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ERLuymVlBThAqe7Nf1sdrpgB6nXfl6wyIW7glHP20f89RA?e=TwjyXj)  |
 | Video VoiceThread| [Ver video](https://uniandes.voicethread.com/share/25485755/)  |
 
 
