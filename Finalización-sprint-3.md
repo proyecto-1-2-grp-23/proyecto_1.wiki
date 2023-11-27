@@ -23,7 +23,7 @@
 | Documento de contexto CI/CD| [Ver documento]()|
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
-| Documento de análisis de ejecución de pruebas| [Ver documento]()|
+| Documento de análisis de ejecución de pruebas| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/ERporWBpaMVMrqqoxWzh9B0Bixq62kAF6nBEw36NtSujzQ?e=hfH3Fz)|
 
 
 
