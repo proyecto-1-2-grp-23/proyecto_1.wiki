@@ -19,7 +19,6 @@
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Video explicativo Back| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Backend%20-%20Daniel.mov?csf=1&web=1&e=G5GH83) [Ver video 2](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back%20II.mp4?csf=1&web=1&e=oBPcg5)|
 | Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EWdeywRERVNCj4BYVWuO6-wBwn2WPKYBK8JnlYsNWTZiDw?e=1AEqbf)|
-| Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EUjnuulCOONLki7B3gP8ioMBtlIVlE1RHDb0RYhr0u6e7Q?e=svaNUU)|
 | Video explicativo de Mobile| [Ver video]()   |
 | Documento de Flujo de trabajo y estrategia de versionamiento| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EUjnuulCOONLki7B3gP8ioMBtlIVlE1RHDb0RYhr0u6e7Q?e=svaNUU)|
 | Video VoiceThread| [Ver video](https://uniandes.voicethread.com/myvoice/thread/25511243/151111644/151111644)  |
