@@ -17,8 +17,9 @@
 
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Video explicativo Back| [Ver video]()|
-| Video explicativo de CI/CD| [Ver video]()   |
+| Video explicativo Back| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Backend%20-%20Daniel.mov?csf=1&web=1&e=G5GH83) [Ver video 2](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back%20II.mp4?csf=1&web=1&e=oBPcg5)|
+| Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Despliegue.mov?csf=1&web=1&e=C1FcDE)   |
+| Video explicativo de Pruebas| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Coverage%20Tests%20-%20David.mp4?csf=1&web=1&e=K3pzR5)   |
 | Documento de contexto CI/CD| [Ver documento]()|
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
