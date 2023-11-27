@@ -19,11 +19,11 @@
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Video explicativo Back| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Backend%20-%20Daniel.mov?csf=1&web=1&e=G5GH83) [Ver video 2](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_6/VIdeos/Avances%20Back%20II.mp4?csf=1&web=1&e=oBPcg5)|
 | Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Despliegue.mov?csf=1&web=1&e=C1FcDE)   |
-| Video explicativo de Pruebas| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Coverage%20Tests%20-%20David.mp4?csf=1&web=1&e=K3pzR5)   |
 | Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EUjnuulCOONLki7B3gP8ioMBtlIVlE1RHDb0RYhr0u6e7Q?e=svaNUU)|
 | Video explicativo de Mobile| [Ver video]()   |
 | Video explicativo de Web| [Ver video]()   |
 | Documento de análisis de ejecución de pruebas| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/ERporWBpaMVMrqqoxWzh9B0Bixq62kAF6nBEw36NtSujzQ?e=hfH3Fz)|
+| Video explicativo de Pruebas| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Coverage%20Tests%20-%20David.mp4?csf=1&web=1&e=K3pzR5)   |
 
 
 
