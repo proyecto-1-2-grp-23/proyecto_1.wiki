@@ -15,7 +15,7 @@
 
 ## Aplicación Web
 
--[ABD Jobs](http://34.102.255.95/)
+[ABC Jobs](http://34.102.255.95/)
 
 ## Entregables de la semana
 
