@@ -25,11 +25,12 @@
 | Video explicativo de CI/CD| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Despliegue.mov?csf=1&web=1&e=jiy8KO)   |
 | Documento de contexto CI/CD| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EWdeywRERVNCj4BYVWuO6-wBwn2WPKYBK8JnlYsNWTZiDw?e=1AEqbf)|
 | Video explicativo de Mobile| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EYCssnciSfROnxk4PAqgYi0BQMMsg3HW_6_3OJNLJVw7FQ?e=c3oz0G)   |
+| Video explicativo de Web| [Ver video](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EahpsUNPYaNOs5otVWdYGuUBDLfbYxV3ZGON2lblEhgGug?e=QuuZqU
+)   |
 | Documento de Flujo de trabajo y estrategia de versionamiento| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EUjnuulCOONLki7B3gP8ioMBtlIVlE1RHDb0RYhr0u6e7Q?e=svaNUU)|
 | Video VoiceThread| [Ver video](https://uniandes.voicethread.com/myvoice/thread/25511243/151111644/151111644)  |
 | Documento de análisis de ejecución de pruebas| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/ERporWBpaMVMrqqoxWzh9B0Bixq62kAF6nBEw36NtSujzQ?e=hfH3Fz)|
 | Video explicativo de Pruebas| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Coverage%20Tests%20-%20David.mp4?csf=1&web=1&e=K3pzR5)   |
-
 
 
 
