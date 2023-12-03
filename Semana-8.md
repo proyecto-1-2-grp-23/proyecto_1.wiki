@@ -15,7 +15,7 @@
 - [Link](https://e-porra-uniandes.atlassian.net/browse/PYF-12) a Jira en donde gestionamos las Épicas, Features e Historias de usuario:
 - [Link](https://uniandes.voicethread.com/share/24624683/​) Video en voicethread con el resumen del avance de la semana 
 - [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ERoofUp-qyFBn_zhefaq8sABC5SolGCl-XvRvOitu1LGdQ?e=Qf9DYH) Video manual tecnico
-- [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/ES7oDIieTZRBrPAJu5PYx3UBluIL4VHFX4NFuFt00yvMOw?e=Gldhbh) Video manual de usuario
+- [Link](https://uniandes.sharepoint.com/:v:/s/Proyectofinal1/EYLR4s-AgqhBhGNan84p9noBtkmKPHIt1u_1C9vBu9AKPQ?e=MqJYLB) Video manual de usuario
 ## Entregables de la semana
 
 |  Entregable     | Enlace|
