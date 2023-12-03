@@ -21,7 +21,7 @@
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Manual Técnico| [ver contenido](https://uniandes.sharepoint.com/:b:/r/sites/Proyectofinal1/Documentos%20compartidos/General/week_8/Manual%20Tecnico/Manual%20T%C3%A9cnico.pdf?csf=1&web=1&e=BnilEu)                                     |
-| Manual de usuario| [ver contenido](https://uniandes.sharepoint.com/:b:/s/Proyectofinal1/EdymLOxCREZBrXYY5eBpStsB2novp5uugt93VEJuTAvAbQ?e=HArSaB)                                     |
+| Manual de usuario Inicial| [ver contenido](https://uniandes.sharepoint.com/:b:/s/Proyectofinal1/EdymLOxCREZBrXYY5eBpStsB2novp5uugt93VEJuTAvAbQ?e=HArSaB)                                     |
 | Manual de usuario Final Web| [ver contenido](https://uniandes.sharepoint.com/:b:/s/Proyectofinal1/ETdS3nwBMvNFt7ZCjraEh8wBGE5XFLC6LHCCJVxlfBXXew?e=pKMW8f) |
 | Manual de usuario Final Móvil| [ver contenido](https://uniandes.sharepoint.com/:b:/s/Proyectofinal1/Ed99sGQ0dExDnstTvn9J6WcBLRlARDfZmeCjIN_rYtnQmg?e=yLuFO4)|
 | Prototipo Figma Movil| [ver contenido](https://www.figma.com/proto/2iL2WAadfUcW11R9h42poW/Mockups_Web_Mobile-project-1?type=design&node-id=231-269&t=57QX6c2YF5eKfBGv-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=231%3A502)                                     |
