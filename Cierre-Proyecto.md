@@ -20,7 +20,6 @@
 |  Entregable     | Enlace|
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | VoideThread| [Ver video](https://uniandes.sharepoint.com/:v:/r/sites/Proyectofinal1/Documentos%20compartidos/General/Proyecto2/week_7/Videos/Backend%20-%20Daniel.mov?csf=1&web=1&e=G5GH83) |
-| Manual de usuario| [Ver video]() |
 | Manual de usuario| [Ver Documento](https://uniandes.sharepoint.com/:f:/s/Proyectofinal1/EqDvYOSM-6tHpTve6sjSEEwB_fi5gFsGpttw5Gx32aMfsg?e=urDuyK) |
 | Documentación APIS| [Ver documento](https://uniandes.sharepoint.com/:u:/s/Proyectofinal1/EaEBEO0GpCtLk8VbELhrHo8BCWsq-rVMbpF72CKCXayYTw?e=29g28q) |
 | Pruebas de rendimiento| [Ver documento](https://uniandes.sharepoint.com/:w:/s/Proyectofinal1/EZ1hGcsHxcFJpi5B8rC0di0BZQ4au3g7MbBG_VwuUNiG_A?e=6AJnRa)|
