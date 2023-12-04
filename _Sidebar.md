@@ -15,4 +15,5 @@
 ### [Semana 5](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Semana-13)
 ### [Semana 6](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Semana-14)
 ### [Semana 7](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Finalizaci%C3%B3n-sprint-3)
+### [Semana 8](https://github.com/proyecto-1-2-grp-23/proyecto_1/wiki/Cierre-Proyecto)
 
